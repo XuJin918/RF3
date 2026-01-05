@@ -1,0 +1,13 @@
+# 核心框架（支持Python3.13）
+streamlit==1.36.0
+
+# 机器学习栈（Python3.13适配版）
+numpy==2.0.0
+pandas==2.2.3
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# 可视化+可解释性库（Python3.13适配）
+matplotlib==3.9.2
+lime==0.2.0.1
+shap==0.46.0
